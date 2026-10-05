@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://korletey-maurice.is-a.dev/sitemap.xml
